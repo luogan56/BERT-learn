@@ -1,0 +1,3 @@
+本文档用于配置BERT情感分析复现与改进实验的完整运行环境。实验基于PyTorch深度学习框架和HuggingFace Transformers库完成。
+致谢
+本项目基于HuggingFace Transformers库实现，感谢开源社区的贡献。
